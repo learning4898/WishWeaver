@@ -1,0 +1,38 @@
+{
+  "name": "autowish-backend",
+  "version": "1.0.0",
+  "description": "AutoWish production-ready backend (Node.js, Express, MongoDB, Cloudinary).",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "autowish",
+    "express",
+    "mongodb",
+    "mongoose",
+    "jwt",
+    "cloudinary",
+    "nodemailer",
+    "node-cron"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cloudinary": "^2.7.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.18.0",
+    "multer": "^2.0.2",
+    "node-cron": "^4.2.1",
+    "nodemailer": "^7.0.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
